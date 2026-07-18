@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "ELECTROCUP 26",
+    "slug": "electrocup-mobile",
+    "scheme": "electrocup",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#060607",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#060607",
+      "resizeMode": "contain",
+      "image": "./assets/splash.png"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nexgenplc.electrocup"
+    },
+    "android": {
+      "package": "com.nexgenplc.electrocup",
+      "adaptiveIcon": {
+        "backgroundColor": "#060607",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "plugins": ["expo-router", "expo-secure-store", "expo-font"],
+    "experiments": { "typedRoutes": true }
+  }
+}
