@@ -39,14 +39,14 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
 export const api = {
   base: BASE,
   // Auth
-  requestOtp: (phone: string) => request<{ ok: boolean; phone: string; devCode: string | null }>('/api/auth/otp/request', { method: 'POST', body: JSON.stringify({ phone }) }),
-  verifyOtp: async (phone: string, code: string) => {
-    const r = await request<{ ok: boolean; token?: string }>('/api/auth/otp/verify', { method: 'POST', body: JSON.stringify({ phone, code }) });
+  requestOtp: (email: string) => request<{ ok: boolean; email: string; devCode: string | null }>('/api/auth/otp/request', { method: 'POST', body: JSON.stringify({ email }) }),
+  verifyOtp: async (email: string, code: string) => {
+    const r = await request<{ ok: boolean; token?: string }>('/api/auth/otp/verify', { method: 'POST', body: JSON.stringify({ email, code }) });
     // TODO(backend): return `token` from verify so native has a reliable session.
     if (r.token) await setToken(r.token);
     return r;
   },
-  me: () => request<{ user: { id: string; phone: string } | null }>('/api/auth/me'),
+  me: () => request<{ user: { id: string; email: string } | null }>('/api/auth/me'),
   logout: async () => { await request('/api/auth/logout', { method: 'POST' }); await setToken(null); },
   saveToken: setToken,
   // Data

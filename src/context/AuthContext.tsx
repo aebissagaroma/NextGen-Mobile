@@ -2,7 +2,7 @@
 import React, { createContext, useContext, useEffect, useState, useCallback } from 'react';
 import { api } from '@/lib/api';
 
-interface User { id: string; phone: string; }
+interface User { id: string; email: string; }
 interface AuthState {
   user: User | null;
   loading: boolean;

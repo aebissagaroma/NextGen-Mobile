@@ -1,12 +1,20 @@
 # ELECTROCUP 26 — Mobile App (Expo / React Native)
 
 The mobile companion to the ELECTROCUP platform. Players register for club
-qualifiers by phone-OTP, follow live brackets and the league table, view player
+qualifiers by email-OTP, follow live brackets and the league table, view player
 profiles, browse the prize showcase, and get alerts. Fans can browse everything
-without an account. Built with **Expo + expo-router + TypeScript**, iOS + Android.
+without an account. Built with **Expo (SDK 54) + expo-router + TypeScript**, iOS + Android.
 
 It talks to the **same backend** as the website (the `electrocup/` Next.js repo)
 — no separate API. Point `EXPO_PUBLIC_API_URL` at that server.
+
+---
+
+## Deployment
+
+Building and distributing the app (Expo Go, EAS APK/TestFlight, store submission)
+is documented in **[`DEPLOYMENT.md`](./DEPLOYMENT.md)**. Deploy the backend first —
+see `electrocup/DEPLOYMENT.md`.
 
 ---
 

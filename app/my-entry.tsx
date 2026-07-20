@@ -26,7 +26,7 @@ export default function MyEntry() {
         <Pressable onPress={() => router.back()}><Ionicons name="chevron-back" size={24} color={colors.ink3} /></Pressable>
       </View>
       <Text style={{ fontFamily: fonts.display, fontSize: 34, color: colors.ink, textTransform: 'uppercase', marginBottom: 8 }}>My <Text style={{ color: colors.accentGlow }}>Entries</Text></Text>
-      {user && <Text style={{ fontFamily: fonts.mono, fontSize: 11, letterSpacing: 1, color: colors.ink3, marginBottom: 24 }}>{user.phone}</Text>}
+      {user && <Text style={{ fontFamily: fonts.mono, fontSize: 11, letterSpacing: 1, color: colors.ink3, marginBottom: 24 }}>{user.email}</Text>}
 
       {entries === null ? <Loading /> : entries.length === 0 ? (
         <Card style={{ padding: 28, alignItems: 'center', gap: 14 }}>
